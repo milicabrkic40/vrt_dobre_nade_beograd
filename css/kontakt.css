@@ -234,3 +234,63 @@ button {
     margin-right: 5px;
     max-width: 100%;
 }
+#meni,
+.hamburger {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 8px 10px;
+        text-align: left;
+    }
+
+    .hamburger {
+        display: inline-block;
+        vertical-align: top;
+        margin: 0;
+        padding: 4px;
+        cursor: pointer;
+    }
+
+    .linkovi {
+        display: none;
+    }
+
+    nav:has(#meni:checked) .linkovi {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 0 15px 15px 15px;
+        border-bottom: 3px solid #d9b56d;
+        background-color: #234536;
+    }
+
+    .linkovi a {
+        display: block;
+        margin: 5px 0;
+        padding: 12px;
+        font-size: 130%;
+    }
+}
+
+.logo {
+    animation: lebdi 3s ease-in-out infinite;
+}
+
+.logo:hover {
+    animation: klati 0.5s ease-in-out infinite;
+}
+
+@keyframes lebdi {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+@keyframes klati {
+    0%, 100% { transform: scale(1.08) rotate(0deg); }
+    25% { transform: scale(1.08) rotate(-4deg); }
+    75% { transform: scale(1.08) rotate(4deg); }
+}
