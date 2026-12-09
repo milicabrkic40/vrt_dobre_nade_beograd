@@ -11,7 +11,7 @@ body {
 }
 
 .logo {
-    width: 240px;
+    width: 120px;
     max-width: 90%;
     height: auto;
     display: block;
@@ -260,12 +260,29 @@ footer a {
 }
 
 @keyframes lebdi {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-8px); }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
 }
 
 @keyframes klati {
-    0%, 100% { transform: scale(1.08) rotate(0deg); }
-    25% { transform: scale(1.08) rotate(-4deg); }
-    75% { transform: scale(1.08) rotate(4deg); }
+
+    0%,
+    100% {
+        transform: scale(1.08) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(1.08) rotate(-4deg);
+    }
+
+    75% {
+        transform: scale(1.08) rotate(4deg);
+    }
 }
